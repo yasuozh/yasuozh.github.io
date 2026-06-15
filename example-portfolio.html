@@ -1,0 +1,125 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>张三 - 个人作品集</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f8fafc;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    .avatar {
+      width: 96px; height: 96px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+      margin: 0 auto 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+      color: white;
+      font-weight: 600;
+    }
+    header h1 { font-size: 28px; font-weight: 700; margin-bottom: 4px; }
+    header .title { font-size: 16px; color: #64748b; margin-bottom: 16px; }
+    .contact-row {
+      display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;
+    }
+    .contact-row a {
+      display: inline-flex; align-items: center; gap: 6px;
+      color: #3b82f6; text-decoration: none; font-size: 14px; font-weight: 500;
+    }
+    .contact-row a:hover { text-decoration: underline; }
+    section { margin-bottom: 40px; }
+    section h2 {
+      font-size: 18px; font-weight: 600; margin-bottom: 16px;
+      padding-bottom: 8px; border-bottom: 2px solid #e2e8f0;
+      display: flex; align-items: center; gap: 8px;
+    }
+    section p { color: #475569; font-size: 15px; }
+    .project-grid { display: grid; gap: 16px; }
+    .project-card {
+      background: white; border: 1px solid #e2e8f0;
+      border-radius: 8px; padding: 20px; transition: box-shadow 0.2s;
+    }
+    .project-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.06); }
+    .project-card h3 { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
+    .project-card p { font-size: 14px; color: #64748b; margin-bottom: 12px; }
+    .tag {
+      display: inline-block; background: #eff6ff; color: #3b82f6;
+      font-size: 12px; font-weight: 500; padding: 2px 10px;
+      border-radius: 12px; margin-right: 6px; margin-bottom: 4px;
+    }
+    footer {
+      text-align: center; padding-top: 32px;
+      border-top: 1px solid #e2e8f0; color: #94a3b8; font-size: 13px;
+    }
+    @media (max-width: 480px) {
+      .container { padding: 32px 16px; }
+      header h1 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">张</div>
+      <h1>张三</h1>
+      <p class="title">全栈开发者 / 独立创作者</p>
+      <div class="contact-row">
+        <a href="mailto:zhangsan@email.com">
+          <i data-lucide="mail" style="width:16px;height:16px;"></i> zhangsan@email.com
+        </a>
+        <a href="#"><i data-lucide="github" style="width:16px;height:16px;"></i> GitHub</a>
+        <a href="#"><i data-lucide="phone" style="width:16px;height:16px;"></i> 138-0000-0000</a>
+      </div>
+    </header>
+
+    <section>
+      <h2><i data-lucide="user" style="width:18px;height:18px;"></i> 关于我</h2>
+      <p>热爱编程的独立开发者，擅长用现代技术栈构建优雅实用的 Web 应用。从大一开始接外包项目，累计服务过 20+ 客户。我相信好的技术应该让生活更简单。</p>
+    </section>
+
+    <section>
+      <h2><i data-lucide="folder" style="width:18px;height:18px;"></i> 作品展示</h2>
+      <div class="project-grid">
+        <div class="project-card">
+          <h3>📊 小店进销存系统</h3>
+          <p>为本地便利店定制的库存管理工具，支持进货记录、销售统计、库存预警。</p>
+          <div><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">SQLite</span></div>
+        </div>
+        <div class="project-card">
+          <h3>🍜 校园外卖拼单平台</h3>
+          <p>方便同学拼单点外卖的小程序，累计用户 2000+，日活 300+。</p>
+          <div><span class="tag">微信小程序</span><span class="tag">Python</span><span class="tag">MySQL</span></div>
+        </div>
+        <div class="project-card">
+          <h3>📝 在线简历生成器</h3>
+          <p>填写信息即可生成精美简历 PDF，支持多套模板，免费使用。</p>
+          <div><span class="tag">Vue</span><span class="tag">Tailwind</span><span class="tag">Puppeteer</span></div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 张三 · 用 ❤️ 和 ☕ 制作</p>
+    </footer>
+  </div>
+  <script>lucide.createIcons();</script>
+</body>
+</html>
